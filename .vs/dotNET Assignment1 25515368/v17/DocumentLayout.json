@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\yunse\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\APP .NET\\.NET A1\\dotNET Assignment1 25515368\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\yunse\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\APP .NET\\.NET A1\\dotNET Assignment1 25515368\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\yunse\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\APP .NET\\.NET A1\\dotNET Assignment1 25515368\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\yunse\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\APP .NET\\.NET A1\\dotNET Assignment1 25515368\\HandleFile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HandleFile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 199,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\yunse\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\APP .NET\\.NET A1\\dotNET Assignment1 25515368\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\yunse\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\APP .NET\\.NET A1\\dotNET Assignment1 25515368\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAEYBAAAAAAAAAAAAAFQBAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T09:50:58.381Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HandleFile.cs",
+              "DocumentMoniker": "C:\\Users\\yunse\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\APP .NET\\.NET A1\\dotNET Assignment1 25515368\\HandleFile.cs",
+              "RelativeDocumentMoniker": "HandleFile.cs",
+              "ToolTip": "C:\\Users\\yunse\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\APP .NET\\.NET A1\\dotNET Assignment1 25515368\\HandleFile.cs",
+              "RelativeToolTip": "HandleFile.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAAAL8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T12:29:39.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\yunse\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\APP .NET\\.NET A1\\dotNET Assignment1 25515368\\User.cs",
+              "RelativeDocumentMoniker": "User.cs",
+              "ToolTip": "C:\\Users\\yunse\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\APP .NET\\.NET A1\\dotNET Assignment1 25515368\\User.cs",
+              "RelativeToolTip": "User.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAgwIgAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T12:03:22.993Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

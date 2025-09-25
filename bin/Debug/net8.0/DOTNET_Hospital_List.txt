@@ -1,0 +1,6 @@
+abc,123,Admin,david,peterson
+D001,asdf,Doctor,david,doctorson,dd@gmail.com,0123123123,1 regent street sydnet nsw
+D002,asdf,Doctor,peter,doctorson,pd@gmail.com,0234234234,1 regnet street sydeny nsw
+P001,asdf,Patient,davy,johnson,dj@gmail.com,0345345345,1 goodsline sydnet nsw,
+P002,asdf,Patient,Kevin,homealone,Kh@gmail.com,0456456456,1 homealcone mel vic,
+P003,asdf,Patient,Ariana,Grande,ari@gmail.com,0456456456,2 george street sydney nsw,

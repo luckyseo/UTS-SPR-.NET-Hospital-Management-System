@@ -1,0 +1,14 @@
+C:\Users\yunse\OneDrive\바탕 화면\.NET A1\dotNET Assignment1 25515368\bin\Debug\net8.0\dotNET Assignment1 25515368.exe
+C:\Users\yunse\OneDrive\바탕 화면\.NET A1\dotNET Assignment1 25515368\bin\Debug\net8.0\dotNET Assignment1 25515368.deps.json
+C:\Users\yunse\OneDrive\바탕 화면\.NET A1\dotNET Assignment1 25515368\bin\Debug\net8.0\dotNET Assignment1 25515368.runtimeconfig.json
+C:\Users\yunse\OneDrive\바탕 화면\.NET A1\dotNET Assignment1 25515368\bin\Debug\net8.0\dotNET Assignment1 25515368.dll
+C:\Users\yunse\OneDrive\바탕 화면\.NET A1\dotNET Assignment1 25515368\bin\Debug\net8.0\dotNET Assignment1 25515368.pdb
+C:\Users\yunse\OneDrive\바탕 화면\.NET A1\dotNET Assignment1 25515368\obj\Debug\net8.0\dotNET Assignment1 25515368.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yunse\OneDrive\바탕 화면\.NET A1\dotNET Assignment1 25515368\obj\Debug\net8.0\dotNET Assignment1 25515368.AssemblyInfoInputs.cache
+C:\Users\yunse\OneDrive\바탕 화면\.NET A1\dotNET Assignment1 25515368\obj\Debug\net8.0\dotNET Assignment1 25515368.AssemblyInfo.cs
+C:\Users\yunse\OneDrive\바탕 화면\.NET A1\dotNET Assignment1 25515368\obj\Debug\net8.0\dotNET Assignment1 25515368.csproj.CoreCompileInputs.cache
+C:\Users\yunse\OneDrive\바탕 화면\.NET A1\dotNET Assignment1 25515368\obj\Debug\net8.0\dotNET Assignment1 25515368.dll
+C:\Users\yunse\OneDrive\바탕 화면\.NET A1\dotNET Assignment1 25515368\obj\Debug\net8.0\refint\dotNET Assignment1 25515368.dll
+C:\Users\yunse\OneDrive\바탕 화면\.NET A1\dotNET Assignment1 25515368\obj\Debug\net8.0\dotNET Assignment1 25515368.pdb
+C:\Users\yunse\OneDrive\바탕 화면\.NET A1\dotNET Assignment1 25515368\obj\Debug\net8.0\dotNET Assignment1 25515368.genruntimeconfig.cache
+C:\Users\yunse\OneDrive\바탕 화면\.NET A1\dotNET Assignment1 25515368\obj\Debug\net8.0\ref\dotNET Assignment1 25515368.dll
